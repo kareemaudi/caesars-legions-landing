@@ -1,0 +1,1 @@
+-- Reserved for agents-specific enhancements (Phase 1 ready, future wire)

@@ -1,0 +1,1 @@
+-- Reserved for blog-specific enhancements (indexes, triggers as needed)

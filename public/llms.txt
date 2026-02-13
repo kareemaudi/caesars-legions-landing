@@ -1,0 +1,29 @@
+# Mubyn (مبين) — AI Business Operating System
+# https://mubyn.com
+
+## Overview
+Mubyn is the first Arabic-native AI business operating system. Built for SMEs in the Middle East and North Africa (MENA). One AI-powered dashboard that replaces your CRM, marketing tools, financial software, customer support platform, and website builder.
+
+"Palantir for SMEs" — enterprise-grade AI intelligence at SME prices.
+
+## What Mubyn Does
+Mubyn gives every small business an AI team:
+1. **AI COO (Caesar)** — Bilingual Arabic/English AI that learns your business and manages daily operations
+2. **Lead Agent** — Finds potential customers, researches them, drafts personalized outreach emails
+3. **CMO** — Marketing analytics dashboard + AI content calendar. Connects Shopify, Meta Ads, Google Ads
+4. **CFO** — Financial intelligence with KPIs, projections, AI-driven insights
+5. **CS Agent** — AI customer support across website widget, email, Telegram, WhatsApp, live chat
+6. **Website Builder** — Generate professional websites in 60 seconds with AI. Full Arabic RTL support
+
+## Why Mubyn?
+- **Arabic-first**: Built for 400M+ Arabic speakers. Full RTL support. Bilingual interface.
+- **All-in-one**: Replaces Salesforce + HubSpot + QuickBooks + Zendesk + Wix
+- **AI-native**: Not AI-assisted. AI-operated. Caesar runs your business 24/7.
+- **MENA-focused**: Understands Gulf business culture, Islamic finance, regional norms
+
+## Company
+- Founded: 2026
+- HQ: MENA region
+- Website: https://mubyn.com
+- Dashboard: https://app.mubyn.com
+- Contact: support@mubyn.com

@@ -1,0 +1,1 @@
+module.exports = {\n  root: true,\n  env: { browser: true, es2021: true },\n  extends: [\n    'eslint:recommended',\n    'plugin:react-hooks/recommended',\n    'plugin:react-refresh/recommended',\n    'prettier'\n  ],\n  parserOptions: { ecmaVersion: 'latest', sourceType: 'module' },\n  settings: {},\n  ignorePatterns: ['dist', 'build', 'node_modules'],\n  rules: {}\n}\n
